@@ -69,3 +69,4 @@ Patient Summary
 Patient Details
 Screenshot
 https://github.com/manalishirurkar84-hub/Healthcare-Dashboard/blob/main/Hospital%20Summary.png
+https://github.com/manalishirurkar84-hub/Healthcare-Dashboard/commit/2358323414e7a50a37bde1465b5a3226eb073816
